@@ -1,0 +1,59 @@
+# NEED STATEMENT
+## Tony automation is an automation based company which is engaged in designing machines that balance a platform for various purposes like carrying objects from one place to another and holding mobile phones. It is now looking to expand it for other applications.
+## INTRODUCTION
+The field of robotics has dominated the minds of people around the world. It was actually the dream of humans to create such a machine that replicates them in every aspect of daily life. Such a machine that reflects their thoughts, gestures, postures and perform the daily life activities. Development in this field for a last couple of decades has transformed dreams into reality. With the use of efficient micro controllers and sensitive sensors has helped a lot in achieving this milestone. Now robots can be seen in our daily life. Robots are employed on production lines in factories, appeared as intelligent machines to do a specific task or used as commercial products.
+Two wheel self-balancing robot is also a development in the field of robotics. This two wheel self-balancing robot is actually based on the concept of Inverted pendulum theory. This type of robot has gained fame and interest among researchers and engineers because it utilizes such a control system that is used to stabilize an unstable system using efficient micro controllers and sensors. Two-wheeled balancing robots can be used in several applications with different perspectives such as an intelligent gardener in agricultural fields, an autonomous trolley in hospitals, shopping malls, offices, airports, healthcare applications or an intelligent robot to guide blind or disable people. These types of robots can effectively work in non-uniform surfaces due to their balanced control system. 
+The aim of our project is to design and implement a two wheel self-balancing robot that would bring many attributes and aspects of robots in it. A suitable micro controller for stabilizing the robot is implemented. Two type of sensors be used to provide tilt information and encoders with motors are used to measure wheel‟s rotation.
+## How Does Balancing Work?
+To keep the robot balanced, the motors must counteract the robot falling. This action requires feedback and correcting elements. The feedback element is the MPU6050 gyroscope + accelerometer, which gives both acceleration and rotation in all three axes. The Arduino uses this to know the current orientation of the robot. The correcting element is the motor and wheel combination.
+
+## 1.What kind of informatiom sources are to be searched.
+
+[Arduino Project-Self Balancing Robot](https://www.youtube.com/watch?v=I6z26LVu5y0)
+
+In this Arduino Project Tutorial, They Built Self Balancing Robot with Smartphone Control using Arduino Micro controller.
+This Self Balancing Robot is a Two-wheeled Robot that balances vertically using a closed-loop algorithm. This Self Balancing Robot Features various modes like Position Hold, Simple Mode, Rise Mode and Joystick Control. This Robot is controllable by a Smartphone device or a Transmitter. Self Balancing robot uses data from the  and Gyroscope to correct its orientation and position.
+
+![self-balancing robot](https://maker.pro/storage/281f5e4/281f5e4aeb91fbb1c23d5b7b7ba7711e.jpeg)
+![DIY](https://secureservercdn.net/198.71.233.106/k8u.855.myftpupload.com/wp-content/uploads/2019/09/THUMNNNNNN-816x459.png)
+The self-balancing robot is essentially an inverted pendulum. It can be balanced better if the center of mass is higher relative to the wheel axles. A higher center of mass means a higher mass moment of inertia, which corresponds to lower angular acceleration (slower fall). This is why They have placed the battery pack on top. The height of the robot, however, was chosen based on the availability of materials.
+
+## 2.What are the existing solutions to the problem?
+
+![Segway](https://www.emovement.ie/wp-content/uploads/2019/05/Scooter-Stickway-Segway-Black-Red-Img01.jpg)
+
+The Segway is a two-wheeled electric vehicle used as a convenient way to travel around towns and cities. It is a self-balancing device and its name is derived from the word "segue" which literally means "follows". 
+
+![Self Balancing Scooter Hoverboard](https://i.pinimg.com/originals/85/2a/56/852a56dae47b1777875fdc395492d344.jpg)
+
+## 3.Have you gone through DIY projects?
+
+![Self Balancing Robot](https://hackster.imgix.net/uploads/attachments/820328/ssqsss_f2y6xJgjvn.PNG?auto=compress%2Cformat&w=680&h=510&fit=max)
+
+1.This project is about to self balancing of robot. in this we can learn the balancing concept and how to control the motors. and it's working is very simple. we use 3-axis accelerometer which interface with the Arduino and send some analog value to the arduino which could be x-axis, y-axis and z-axis.
+
+![Self balancing Robot](https://journals.sagepub.com/na101/home/literatum/publisher/sage/journals/content/arxa/2018/arxa_15_2/1729881418770865/20180427/images/medium/10.1177_1729881418770865-fig1.gif)
+
+2.This article introduces the development of a two-wheeled self-balancing robot, called the Kookmin University segWAY (KUWAY), which employs CMG to generate torque around the pitch (left–right) axis. The KUWAY is shown in Figure 1. Even though most systems having CMG use it to generate torque around the roll axis, in the KUWAY, the CMG generates torque around the pitch axis. As a result, the KUWAY can maintain its balance against a disturbance while using minimized movement. That is, it guarantees both stability and safety.
+
+The reffered websites are as follows
+
+1.[Uni Assignment Center](https://www.uniassignment.com/essay-samples/information-technology/two-wheel-self-balancing-robot-information-technology-essay.php)
+
+2.[Circuit Digets](https://circuitdigest.com/microcontroller-projects/arduino-based-self-balancing-robot)
+
+3.[SAGE Journals](https://journals.sagepub.com/doi/full/10.1177/1729881418770865)
+
+4.[Arduino Project Hub](https://create.arduino.cc/projecthub/electronicprojects/self-balancing-robot-190daf)
+
+5.[Arduino Self Balancing Robot](https://www.youtube.com/watch?v=UuwjnbXd3t4&t=509s)
+
+6.[Electronicsfour.com](https://electronicsforu.com/electronics-projects/arduino-self-balancing-robot-segway)
+
+7.[HACKEYDAY](https://hackaday.com/tag/self-balancing-robot/)
+
+8.[Instructables.com](https://www.instructables.com/id/Self-Balancing-Robot-Using-PID-Algorithm-STM-MC/)
+
+9.[https://www.amazon.in/Excel-Robotics-Balancing-Robot-Yellow/dp/B01MYWBZVI](https://www.amazon.in/Excel-Robotics-Balancing-Robot-Yellow/dp/B01MYWBZVI)
+
+10.[https://www.youtube.com/watch?v=yL43DSVdEEQ](https://www.youtube.com/watch?v=yL43DSVdEEQ)
