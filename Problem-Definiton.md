@@ -15,18 +15,25 @@
 
 ## Framing Objectives
 1.To design a robot which can balance itself and able to balance other weight kept on it.
+
 2.It should balance light objects kept on it.
+
 3.It should be user-friendly,strong,durable,movable,should have good strength and have capacity to stand when any  weight is kept on it.
+
 4.Robot should be full automatic and power effecient.
 
 ## IDENTIFYING CONSTRAINT
 1.The robot should be delivered within 3 monthes.
+
 2.The cost of the robot should be nearly 4000INR.
+
 3.The robot should be able to carry a load of minimum 100gm.
+
 4.The size of the robot must be 20cm in length,10cm in breadth and 35cm in height.
 
 ## Establishing Function.
 1.The robot should contain LED lights on it.
+
 2.The robot should be able to sense obstacles coming infront it it.
 
 
