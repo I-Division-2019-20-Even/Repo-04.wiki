@@ -23,9 +23,9 @@
 4.Robot should be full automatic and power effecient.
 
 ## IDENTIFYING CONSTRAINT
-1.The robot should be delivered within 3 monthes.
+1.The robot should be delivered within 3 months.
 
-2.The cost of the robot should be nearly 4000INR.
+2.The cost of the robot should be nearly 4000 INR.
 
 3.The robot should be able to carry a load of minimum 100gm.
 
