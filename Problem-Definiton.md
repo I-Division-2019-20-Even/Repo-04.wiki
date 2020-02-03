@@ -8,10 +8,10 @@
 |6.|Should the robots contain some lights on it.|Yes,it should have LED light on it.|Function.|
 |7.|Should the robot sense the obstacles infront of it.|Yes,it should make a noise when some obstacle come infront of it.|Function.|
 |8.|How much time do you want to run the robot?|It should run minimum for 3 hours.|Constraint.|
-|9.|What should be the budget for your robot.|The cost should be nearly to Rs.4000.|Constraint.|
+|9.|What should be the budget for your robot.|The cost should be nearly to Rs.4000/-.|Constraint.|
 |10.|In what duration of time,you want the robot.|The robot should be finished within 3 months.|Constraint.|  
 
-## Framing Objectives
+## Framing Objectives:
 1.To design a robot which can balance itself and able to balance other weight kept on it.
 
 2.It should balance light objects kept on it.
@@ -20,22 +20,22 @@
 
 4.Robot should be full automatic and power effecient.
 
-## IDENTIFYING CONSTRAINT
+## IDENTIFYING CONSTRAINTS:
 1.The robot should be delivered within 3 months.
 
-2.The cost of the robot should be nearly 4000 INR.
+2.The cost of the robot should be nearly Rs.4000/-.
 
 3.The robot should be able to carry a load of minimum 100gm.
 
 4.The size of the robot must be 20cm in length,10cm in breadth and 35cm in height.
 
-## Establishing Function.
+## Establishing Functions:
 1.The robot should contain LED lights on it.
 
 2.The robot should be able to sense obstacles coming infront it it.
 
-## Problem definition.
-Design a user-friendly robot which can balance itself and also an object which is kept on it.The weight of the robot should be less than 1500gms.The dimensions of the robot must be 20cm in length,10cm in breadth and 35cm in height.It should be able to balance a weight of less than 100gms.The robot must be controlled by remote(manually).The robot must be fixed with LED lights.It should have a good battery with a battery life of minimum 3 hours.The cost should be about Rs.4000 and should be manufactured within 3 months.
+## Problem definition:
+Design a user-friendly robot which can balance itself and also an object which is kept on it.The weight of the robot should be less than 1500gms.The dimensions of the robot must be 20cm in length,10cm in breadth and 35cm in height.It should be able to balance a weight of less than 100gms.The robot must be controlled by remote(manually).The robot must be fixed with LED lights.It should have a good battery with a battery life of minimum 3 hours.The cost should be about Rs.4000/- and should be manufactured within 3 months.
   
 
 
