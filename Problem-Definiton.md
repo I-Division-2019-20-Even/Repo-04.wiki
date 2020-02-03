@@ -36,7 +36,7 @@
 2.The robot should be able to sense obstacles coming infront it it.
 
 ## Problem definition.
-Design a user-frindly robot which can balance itself and also an object which is kept on it.The weight of the robot should be less than 1500gms.The dimensions of the robot must be 20cm in length,10cm in breadth and 35cm in height.It should be able to balance a weight of less than 100gms.The robot must be controlled by remote(manually).The robot must be fixed with LED lights.It should have a good battery with a battery life of minimum 3 hours.The cost should be about 4000 INR and should be manufactured within 3 months.
+Design a user-friendly robot which can balance itself and also an object which is kept on it.The weight of the robot should be less than 1500gms.The dimensions of the robot must be 20cm in length,10cm in breadth and 35cm in height.It should be able to balance a weight of less than 100gms.The robot must be controlled by remote(manually).The robot must be fixed with LED lights.It should have a good battery with a battery life of minimum 3 hours.The cost should be about 4000 INR and should be manufactured within 3 months.
   
 
 
