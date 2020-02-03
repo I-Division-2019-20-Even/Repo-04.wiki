@@ -1,3 +1,6 @@
+# The Designs of Self Balancing Robot are:
+## Design 1:
+
 # Below are identified and priorities objectives:
   1. Use of standard parts.
   2. Ease of Use.
