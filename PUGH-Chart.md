@@ -2,6 +2,7 @@
 ## Design 1:
 ![Bhargav](![Uploading Self Balancing Robot Design 1.Bhargav.jpg…]())
 ## Design 2:
+![![Uploading Self Balancing Robot Design 2.Aaryan.jpg…]()](![Uploading Self Balancing Robot Design 2.Aaryan.jpg…]())
 
 # Below are identified and priorities objectives:
   1. Use of standard parts.
