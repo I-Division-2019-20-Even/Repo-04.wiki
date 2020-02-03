@@ -1,15 +1,15 @@
 |Sl.no|Questions|Answers|Objectvies|
 |-|------|-------|----------|
-|1.|May I know your need.|I need a balacing robot which can balance itself when a weight is kept on it.|Objective and function |
-|2.|What must be the weight of the robot|It should be less than 1500gm.|Constraint.|
-|3.|What must be the size of robot.|It should be 20cm in length,10cm in breadth and 35cm in height.|Constraint.|
+|1.|What is the need of user?|I need a balacing robot which can balance itself when a weight is kept on it.|Objective and function |
+|2.|What must be the weight of the robot?|It should be less than 1500gm.|Constraint.|
+|3.|What must be the size of robot?|It should be 20cm in length,10cm in breadth and 35cm in height.|Constraint.|
 |4.|How much external weight should it handle?|It should be less than 100gm.|Constraint.|
-|5.|Do you want to control the robot remotely.|It must be remote control.|Objective.|
-|6.|Should the robots contain some lights on it.|Yes,it should have LED light on it.|Function.|
-|7.|Should the robot sense the obstacles infront of it.|Yes,it should make a noise when some obstacle come infront of it.|Function.|
+|5.|Do you want to control the robot remotely?|It must be remote control.|Objective.|
+|6.|Should the robot contain some lights on it?|Yes,it should have LED light on it.|Function.|
+|7.|Should the robot sense the obstacles infront of it?|Yes,it should make a noise when some obstacle come infront of it.|Function.|
 |8.|How much time do you want to run the robot?|It should run minimum for 3 hours.|Constraint.|
-|9.|What should be the budget for your robot.|The cost should be nearly to Rs.4000/-.|Constraint.|
-|10.|In what duration of time,you want the robot.|The robot should be finished within 3 months.|Constraint.|  
+|9.|What should be the budget for your robot?|The cost should be nearly to Rs.4000/-.|Constraint.|
+|10.|In what duration of time,do you want the robot?|The robot should be finished within 3 months.|Constraint.|  
 
 ## Framing Objectives:
 1.To design a robot which can balance itself and able to balance other weight kept on it.
