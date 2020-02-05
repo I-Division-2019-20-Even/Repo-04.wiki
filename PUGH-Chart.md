@@ -1,8 +1,15 @@
 # The Designs of Self Balancing Robot are:
-## Design 1:
-![Bhargav](![Uploading Self Balancing Robot Design 1.Bhargav.jpg…]())
-## Design 2:
-![![Uploading Self Balancing Robot Design 2.Aaryan.jpg…]()](![Uploading Self Balancing Robot Design 2.Aaryan.jpg…]())
+## Design 1 :
+![Bhargav](https://user-images.githubusercontent.com/59831140/73773366-0f993c80-47a8-11ea-9d63-66c0cb5254e1.jpeg)
+
+## Design 2 :
+![Aryan](https://user-images.githubusercontent.com/59831140/73773374-12942d00-47a8-11ea-958c-9f02679387d7.jpeg)
+
+## Design 3 :
+![Sujay](https://user-images.githubusercontent.com/59831140/73806185-c7e9d380-47ee-11ea-845c-42a0f9d7115a.jpeg)
+
+## Design 4 :
+![Nivesh](https://user-images.githubusercontent.com/59831140/73806186-c7e9d380-47ee-11ea-9293-551c99bd0ab7.jpeg)
 
 # Below are identified and priorities objectives:
   1. Use of standard parts.
