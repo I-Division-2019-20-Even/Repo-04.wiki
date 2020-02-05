@@ -37,5 +37,5 @@
 |   |-Score|    |6|    |5|14|
 |   |Total|    |10|0|17|-3|
 
-The best concept selected is **"Design 3".**
+## The best concept selected is **"Design 3".**
 
