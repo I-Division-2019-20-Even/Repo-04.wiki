@@ -32,10 +32,28 @@
 |2.|Ease of Use|5|+|Datum|+|+|
 |3.|Stability in a Position|6|-|Datum|+|+|
 |4.|Cost|5|+|Datum|-|-|
-|5.|Robot Weight|3|0|Datum|0|-|
+|5.|Robot Weight|3|0|Datum|0|0|
 |   |+Score|    |16|   |23|11|
-|   |-Score|    |6|    |5|14|
-|   |Total|    |10|0|17|-3|
+|   |-Score|    |6|    |5|11|
+|   |Total|    |10|0|17|0|
 
 ## The best concept selected is **"Design 3".**
 
+## Justification:
+|Design Number|Objestives|Score Given|Justification|
+|-------------|---------|-----------|-------------|
+|1.|Use of standard parts|6|The Rectangular frames are easily available|
+|1.|Ease of use|5|The outer structure is simpler then the Datum and easy to use|
+|1.|Stability in a position|-6|The battery is placed at the bottom and the top part may not be balanced while moving|
+|1.|cost|5|The parts used are more simpler and cheaper than the Datum|
+|1.|Robot Weight|0|The weight of the robot is same as that of the Datum|
+|3.|Use of standard parts|12|More standard parts are used as compared to the Datum|
+|3.|Ease of use|5|Stepper Motor is used which is more efficient than DC motor which is used in Datum |
+|3.|Stability in a position|6|The battery is placed at the top and the Center of mass is at the center |
+|3.|cost|-5|The parts used are more and Expensive than the Datum|
+|3.|Robot Weight|0|The weight of the robot is same as that of the Datum|
+|4.|Use of standard parts|-6|The parts used are not easily available in the market|
+|4.|Ease of use|5|Stepper Motor is used which is more efficient than DC motor which is used in Datum |
+|4.|Stability in a position|6|As the height of the motor is less, so the center of mass is at the center |
+|4.|cost|-5|The parts used are more and Expensive than the Datum|
+|4.|Robot Weight|0|The weight of the robot is same as that of the Datum|
