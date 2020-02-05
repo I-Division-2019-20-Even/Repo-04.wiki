@@ -53,7 +53,10 @@
 |3.|cost|-5|The parts used are more and Expensive than the Datum|
 |3.|Robot Weight|0|The weight of the robot is same as that of the Datum|
 |4.|Use of standard parts|-6|The parts used are not easily available in the market|
-|4.|Ease of use|5|Stepper Motor is used which is more efficient than DC motor which is used in Datum |
+|4.|Ease of use|5|Stepper motor is used which is more efficient than DC motor which is used in Datum |
 |4.|Stability in a position|6|As the height of the motor is less, so the center of mass is at the center |
-|4.|cost|-5|The parts used are more and Expensive than the Datum|
+|4.|cost|-5|The parts used are more and expensive than the Datum|
 |4.|Robot Weight|0|The weight of the robot is same as that of the Datum|
+
+## Clustering of sub-systems :
+![](https://user-images.githubusercontent.com/59831140/73809989-fc638c80-47fa-11ea-9d06-1a598aa0733b.jpg)
