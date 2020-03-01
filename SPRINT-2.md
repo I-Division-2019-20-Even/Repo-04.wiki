@@ -3,7 +3,7 @@
 
 ## BILL OF MATERIALS : 
 |SL.NO|PART NAME|QUANTITY|SPECIFICATION OF THE PART|FABRICATION|
-|-----|---------|--------|--------------------|
+|-----|---------|--------|-------------------------|-----------|
 |1|Housing of Microcontrollers and modules|2|(15 * 5 * 0.5) cm|Laser Cutting|
 |2|Stepper Motor|2|2 Kg N-m|
 |3|Battery|1|12 V,2200 mAh|
