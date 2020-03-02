@@ -59,4 +59,4 @@
 |4.|Robot Weight|0|The weight of the robot is same as that of the Datum|
 
 ## Clustering of sub-systems :
-![](https://user-images.githubusercontent.com/59831140/73812208-15bc0700-4802-11ea-9dcb-f87791300264.jpg)
+![](https://user-images.githubusercontent.com/59831140/75667125-17f87080-5c9d-11ea-9283-d92859dec8ee.jpeg)
