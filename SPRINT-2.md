@@ -13,3 +13,6 @@
 
 ## FLOWCHART
 ![](https://user-images.githubusercontent.com/60011972/74607623-5835eb80-5100-11ea-8a15-467b7b5cfee8.jpg)
+
+## 3D PARTS
+https://drive.google.com/file/d/1bOaClBJvurHdAnTP-iREDtQO1lfibLio/view?usp=sharing
