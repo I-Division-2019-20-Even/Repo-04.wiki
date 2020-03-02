@@ -15,3 +15,4 @@
 |9|Double sided Tape|1|Single Roll|
 
 ## FLOWCHART
+![](https://user-images.githubusercontent.com/59831140/75659946-ea0d2f00-5c90-11ea-8417-d9ec58dc570c.jpeg)
