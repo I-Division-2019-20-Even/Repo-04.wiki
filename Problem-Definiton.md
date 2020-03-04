@@ -2,7 +2,7 @@
 |-|------|-------|----------|
 |1.|What is the need of user?|A balancing system which can balance itself when an object is kept on it.|Objective and function |
 |2.|What must be the weight of the system?|It should be less than 1500gm.|Constraint.|
-|3.|What must be the dimensions of the system?|It should be 20cm x 10cm x 35cm |Constraint.|
+|3.|What must be the dimensions of the system?|It should be 12cm x 7cm x 15cm |Constraint.|
 |4.|How much external weight should system handle?|It should be less than 100gm.|Constraint.|
 |5.|Do you want to control the system remotely?|It must be remote controlled.|Objective.|
 |6.|Should the system contain indicators on it?|Yes,it should have indicators on it.|Function.|
@@ -35,7 +35,7 @@
 2.The system should be able to sense obstacles coming infront of it.
 
 ## Problem definition:
-Design a user-friendly system which can balance itself and also an object which is kept on it.The weight of the system should be less than 1500gms.The dimensions of the system should be 20cm x 10cm x 35cm.It should be able to balance a weight of less than 100gms.The system must be controlled by remote(manually).The system must be fixed with indicators.It should have a good battery with a battery life of minimum 3 hours.The cost should be about Rs.4000/- and should be manufactured within 3 months.
+Design a user-friendly system which can balance itself and also an object which is kept on it.The weight of the system should be less than 1500gms.The dimensions of the system should be 12cm x 7cm x 15cm.It should be able to balance a weight of less than 100gms.The system must be controlled by remote(manually).The system must be fixed with indicators.It should have a good battery with a battery life of minimum 3 hours.The cost should be about Rs.4000/- and should be manufactured within 3 months.
   
 
 
