@@ -15,6 +15,7 @@
 |9|Double sided Tape|1|Single Roll|
 
 ## FLOWCHART
-![https://user-images.githubusercontent.com/59908296/75846376-2318e100-5e02-11ea-9dc3-8ee5d20f2d06.jpg](https://user-images.githubusercontent.com/59908296/75846376-2318e100-5e02-11ea-9dc3-8ee5d20f2d06.jpg)
+![https://user-images.githubusercontent.com/59908296/75846581-c8cc5000-5e02-11ea-9876-f77103e30291.jpg](https://user-images.githubusercontent.com/59908296/75846581-c8cc5000-5e02-11ea-9876-f77103e30291.jpg)
+
 ## 3D PARTS
 https://drive.google.com/file/d/1nR7bFD58hTmxrSVn7j2n_KphCTOI2G2b/view?usp=sharing
