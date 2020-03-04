@@ -1,1 +1,1 @@
-![](https://user-images.githubusercontent.com/59831140/75654473-d1e3e280-5c85-11ea-9e71-1609f60d849b.png)
+![3D Model](https://user-images.githubusercontent.com/59831140/75847287-c7038c00-5e04-11ea-8569-b28188f66a01.png)
