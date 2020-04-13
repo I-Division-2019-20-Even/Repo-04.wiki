@@ -1,6 +1,10 @@
 # MOTOR SIZING
 Torque, T = F*r
+
+
 F = W = 1200 gm = 1.2 Kg
+
+
 where, r = radius of wheel = 7 cm.
 
 
@@ -19,10 +23,8 @@ For each motor,
 **Torque = 8.4/2 = 4.2 Kg-cm.**
 
 ***
-
 # BATTERY SIZING
 Battery Capacity = Current (I) * Time(sec)
-
 
                   = 400 mA      * 3 h
 
