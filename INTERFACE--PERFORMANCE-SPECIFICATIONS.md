@@ -10,19 +10,19 @@
 |-------------------|-------------|------------------------|
 |Material Interaction|✔|✔|
 |Data Interaction|✔|✔|
-|Spatial Interaction|✔|-|
+|Spatial Interaction|✔|−|
 
 |Motional Unit|Self Balancing Unit|User Acknowledgment Unit|
 |-------------|-------------------|------------------------|
 |Material Interaction|✔|✔|
 |Data Interaction|✔|✔|
-|Spatial Interaction|✔|-|
+|Spatial Interaction|✔|−|
 
 |User Acknowledgment Unit|Self Balancing Unit|Motional Unit|
 |------------------------|-------------------|-------------|
 |Material Interaction|✔|✔|
 |Data Interaction|✔|✔|
-|Spatial Interaction|-|-|
+|Spatial Interaction|−|−|
 
 ## Interface Performance Specifications:
 |Self Balancing Unit|Motional Unit|User Acknowledgment Unit|
