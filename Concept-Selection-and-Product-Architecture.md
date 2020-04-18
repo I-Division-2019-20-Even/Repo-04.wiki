@@ -35,7 +35,7 @@
 |5.|Robot Weight|3|0|Datum|0|0|
 |   |+Score|    |16|   |23|11|
 |   |-Score|    |6|    |5|11|
-|   |Total|    |10|0|17|0|
+|   |Total|    |10|0|18|0|
 
 ## The best concept selected is **"Design 3".**
 
