@@ -6,23 +6,23 @@
 
 3)User Acknowledgment Unit
 
-|Self Balancing Unit|Motional Unit|User Acknowledgment Unit|
-|-------------------|-------------|------------------------|
-|Material Interaction|✔|✔|
-|Data Interaction|✔|✔|
-|Spatial Interaction|✔|−|
+|Type|Self Balancing Unit|Motional Unit|User Acknowledgment Unit|
+|----|-------------------|-------------|------------------------|
+|Material Interaction|0|1|1|
+|Data Interaction|0|1|1|
+|Spatial Interaction|0|1|0|
 
-|Motional Unit|Self Balancing Unit|User Acknowledgment Unit|
-|-------------|-------------------|------------------------|
-|Material Interaction|✔|✔|
-|Data Interaction|✔|✔|
-|Spatial Interaction|✔|−|
+|Type|Motional Unit|Self Balancing Unit|User Acknowledgment Unit|
+|----|-------------|-------------------|------------------------|
+|Material Interaction|0|1|1|
+|Data Interaction|0|1|1|
+|Spatial Interaction|0|1|0|
 
-|User Acknowledgment Unit|Self Balancing Unit|Motional Unit|
-|------------------------|-------------------|-------------|
-|Material Interaction|✔|✔|
-|Data Interaction|✔|✔|
-|Spatial Interaction|−|−|
+|Type|User Acknowledgment Unit|Self Balancing Unit|Motional Unit|
+|----|------------------------|-------------------|-------------|
+|Material Interaction|0|1|1|
+|Data Interaction|0|1|1|
+|Spatial Interaction|0|0|0|
 
 ## Interface Performance Specifications:
 |Self Balancing Unit|Motional Unit|User Acknowledgment Unit|
