@@ -1,4 +1,4 @@
-# User Acknoledgment:
+# User Acknowledgment:
 ## 3 D MODELING:
 ### LED:
 ![LED](https://user-images.githubusercontent.com/60025609/74602429-610dc980-50ce-11ea-951e-d373e7360a4f.png)
