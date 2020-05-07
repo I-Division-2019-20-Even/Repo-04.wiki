@@ -15,8 +15,8 @@
 |3|Battery|1|12V,2200 mAh| Rs.2100/-|
 |4|Stepper Motor driver module|2|A4988|  Rs.90/-|
 |5|MPU 6050|1|Gy 521|Rs.150/- |
-|6|Jumper Wires[M2M]|1[Pack of 20]|| Rs.60/-|
-|7|Jumper Wires[M2F]|1[Pack of 20]|  |Rs.60/-|
+|6|Jumper Wires[M2M]|1[Pack of 20]  || Rs.60/-|
+|7|Jumper Wires[M2F]|1[Pack of 20]  ||Rs.60/-|
 |8|Bread Board|1|  | Rs.65/-|
 |9|Arduino Mega 2560|1|  |Rs.650/-|
 |10|IR sensors|1|  |Rs.50/-|
