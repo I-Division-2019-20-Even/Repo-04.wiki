@@ -17,10 +17,9 @@
 |5|MPU 6050|1|Gy 521| |Rs.150/- | |
 |6|Jumper Wires[M2M]|1[Pack of 20]| Rs.60/-|
 |7|Jumper Wires[M2F]|1[Pack of 20]|  |Rs.60/-|
-|8|Double sided tape|1|Single roll|  |       |
-|9|Bread Board|1|  | Rs.65/-|
-|10|Arduino Mega 2560|1|  |Rs.650/-|
-|11|IR sensors|1|  |Rs.50/-|
-|12|LED lights|4|  |Rs.3/-|
+|8|Bread Board|1|  | Rs.65/-|
+|9|Arduino Mega 2560|1|  |Rs.650/-|
+|10|IR sensors|1|  |Rs.50/-|
+|11|LED lights|4|  |Rs.3/-|
 
 
