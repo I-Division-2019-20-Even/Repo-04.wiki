@@ -6,6 +6,6 @@ Basically, the self-balancing platform consists of a platform which is balanced 
 
 ## How does balancing work:
 The platform developed is able maintain accurate pitch and roll angles required for proper balancing of the platform. The platform balances the objects placed over it and hence prevent them falling from it in presence of mechanical disturbances.
-## 1.What kind of informatiom sources are to be searched.
+## 1.What kind of information sources are to be searched.
 
 [Self balancing platform](https://youtu.be/2kD8k4qUK1Y)
